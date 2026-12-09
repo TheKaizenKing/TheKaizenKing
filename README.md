@@ -29,9 +29,9 @@ Most of my work lives in private repositories.
 #### Gemba Group
 
 <p>
-  <a href="https://github.com/Gemba-Group/website"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheKaizenKing/TheKaizenKing/main/assets/cards/website-dark.svg"><img src="assets/cards/website.svg" alt="website: The Gemba Group website, brand guide and component library. Private repository." width="49%"></picture></a>
-  <a href="https://github.com/Gemba-Group/team-hansei"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheKaizenKing/TheKaizenKing/main/assets/cards/team-hansei-dark.svg"><img src="assets/cards/team-hansei.svg" alt="team-hansei: Team Hansei: a team self-assessment for better ways of working, with a PDF to keep. Private repository." width="49%"></picture></a>
-  <a href="https://github.com/Gemba-Group/practice-toolkit"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheKaizenKing/TheKaizenKing/main/assets/cards/practice-toolkit-dark.svg"><img src="assets/cards/practice-toolkit.svg" alt="practice-toolkit: A library of practical tools and techniques people can use. Private repository." width="49%"></picture></a>
+  <a href="https://github.com/Gemba-Group/website"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheKaizenKing/TheKaizenKing/output/cards/website-dark.svg"><img src="https://raw.githubusercontent.com/TheKaizenKing/TheKaizenKing/output/cards/website.svg" alt="website: The Gemba Group website, brand guide and component library. Private repository." width="49%"></picture></a>
+  <a href="https://github.com/Gemba-Group/team-hansei"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheKaizenKing/TheKaizenKing/output/cards/team-hansei-dark.svg"><img src="https://raw.githubusercontent.com/TheKaizenKing/TheKaizenKing/output/cards/team-hansei.svg" alt="team-hansei: Team Hansei: a team self-assessment for better ways of working, with a PDF to keep. Private repository." width="49%"></picture></a>
+  <a href="https://github.com/Gemba-Group/practice-toolkit"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheKaizenKing/TheKaizenKing/output/cards/practice-toolkit-dark.svg"><img src="https://raw.githubusercontent.com/TheKaizenKing/TheKaizenKing/output/cards/practice-toolkit.svg" alt="practice-toolkit: A library of practical tools and techniques people can use. Private repository." width="49%"></picture></a>
 </p>
 
 Live: [gembagroup.co.uk](https://www.gembagroup.co.uk/) · [hansei.gembagroup.co.uk](https://hansei.gembagroup.co.uk/) · [toolkit.gembagroup.co.uk](https://toolkit.gembagroup.co.uk/)  
@@ -40,7 +40,7 @@ Pull requests: [website](https://github.com/Gemba-Group/website/pulls) · [team-
 #### Plainspoke
 
 <p>
-  <a href="https://github.com/TheKaizenKing/plainspoke"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheKaizenKing/TheKaizenKing/main/assets/cards/plainspoke-dark.svg"><img src="assets/cards/plainspoke.svg" alt="plainspoke: Websites for small businesses. Private repository." width="49%"></picture></a>
+  <a href="https://github.com/TheKaizenKing/plainspoke"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheKaizenKing/TheKaizenKing/output/cards/plainspoke-dark.svg"><img src="https://raw.githubusercontent.com/TheKaizenKing/TheKaizenKing/output/cards/plainspoke.svg" alt="plainspoke: Websites for small businesses. Private repository." width="49%"></picture></a>
 </p>
 
 Live: [plainspoke.co.uk](https://plainspoke.co.uk/)  
@@ -49,8 +49,8 @@ Pull requests: [plainspoke](https://github.com/TheKaizenKing/plainspoke/pulls)
 #### Invictus
 
 <p>
-  <a href="https://github.com/Invictus-Gaming-Studios/iron-wing"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheKaizenKing/TheKaizenKing/main/assets/cards/iron-wing-dark.svg"><img src="assets/cards/iron-wing.svg" alt="iron-wing: The studio's first game. Private repository." width="49%"></picture></a>
-  <a href="https://github.com/Invictus-Gaming-Studios/gridwarden"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheKaizenKing/TheKaizenKing/main/assets/cards/gridwarden-dark.svg"><img src="assets/cards/gridwarden.svg" alt="gridwarden: An original isometric action game with a transforming rig. Private repository." width="49%"></picture></a>
+  <a href="https://github.com/Invictus-Gaming-Studios/iron-wing"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheKaizenKing/TheKaizenKing/output/cards/iron-wing-dark.svg"><img src="https://raw.githubusercontent.com/TheKaizenKing/TheKaizenKing/output/cards/iron-wing.svg" alt="iron-wing: The studio's first game. Private repository." width="49%"></picture></a>
+  <a href="https://github.com/Invictus-Gaming-Studios/gridwarden"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheKaizenKing/TheKaizenKing/output/cards/gridwarden-dark.svg"><img src="https://raw.githubusercontent.com/TheKaizenKing/TheKaizenKing/output/cards/gridwarden.svg" alt="gridwarden: An original isometric action game with a transforming rig. Private repository." width="49%"></picture></a>
 </p>
 
 Pull requests: [iron-wing](https://github.com/Invictus-Gaming-Studios/iron-wing/pulls) · [gridwarden](https://github.com/Invictus-Gaming-Studios/gridwarden/pulls)
@@ -58,9 +58,9 @@ Pull requests: [iron-wing](https://github.com/Invictus-Gaming-Studios/iron-wing/
 #### My own
 
 <p>
-  <a href="https://github.com/TheKaizenKing/onlinesafe"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheKaizenKing/TheKaizenKing/main/assets/cards/onlinesafe-dark.svg"><img src="assets/cards/onlinesafe.svg" alt="onlinesafe: Practical, independent guidance to help UK parents and the public stay safe online. Private repository." width="49%"></picture></a>
-  <a href="https://github.com/TheKaizenKing/the-dragon-at-the-centre-of-the-maze"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheKaizenKing/TheKaizenKing/main/assets/cards/the-dragon-at-the-centre-of-the-maze-dark.svg"><img src="assets/cards/the-dragon-at-the-centre-of-the-maze.svg" alt="the-dragon-at-the-centre-of-the-maze: The Dragon at the Centre of the Maze, a book. Private repository." width="49%"></picture></a>
-  <a href="https://github.com/TheKaizenKing/ai-foundation"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheKaizenKing/TheKaizenKing/main/assets/cards/ai-foundation-dark.svg"><img src="assets/cards/ai-foundation.svg" alt="ai-foundation: Contribution rules and governance for my repositories. Private repository." width="49%"></picture></a>
+  <a href="https://github.com/TheKaizenKing/onlinesafe"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheKaizenKing/TheKaizenKing/output/cards/onlinesafe-dark.svg"><img src="https://raw.githubusercontent.com/TheKaizenKing/TheKaizenKing/output/cards/onlinesafe.svg" alt="onlinesafe: Practical, independent guidance to help UK parents and the public stay safe online. Private repository." width="49%"></picture></a>
+  <a href="https://github.com/TheKaizenKing/the-dragon-at-the-centre-of-the-maze"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheKaizenKing/TheKaizenKing/output/cards/the-dragon-at-the-centre-of-the-maze-dark.svg"><img src="https://raw.githubusercontent.com/TheKaizenKing/TheKaizenKing/output/cards/the-dragon-at-the-centre-of-the-maze.svg" alt="the-dragon-at-the-centre-of-the-maze: The Dragon at the Centre of the Maze, a book. Private repository." width="49%"></picture></a>
+  <a href="https://github.com/TheKaizenKing/ai-foundation"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheKaizenKing/TheKaizenKing/output/cards/ai-foundation-dark.svg"><img src="https://raw.githubusercontent.com/TheKaizenKing/TheKaizenKing/output/cards/ai-foundation.svg" alt="ai-foundation: Contribution rules and governance for my repositories. Private repository." width="49%"></picture></a>
 </p>
 
 Live: [onlinesafe.org.uk](https://onlinesafe.org.uk/)  
