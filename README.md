@@ -24,7 +24,7 @@ Most of my work lives in private repositories.
 
 ### Projects
 
-<a href="https://github.com/pulls?q=is%3Apr+is%3Aopen+org%3AGemba-Group+user%3ATheKaizenKing+org%3AInvictus-Gaming-Studios"><img src="https://img.shields.io/badge/All_open_pull_requests-79259B?style=for-the-badge" alt="All open pull requests across these projects"></a>
+<a href="https://github.com/pulls?q=is%3Apr+is%3Aopen+%28org%3AGemba-Group+OR+user%3ATheKaizenKing+OR+org%3AInvictus-Gaming-Studios%29"><img src="https://img.shields.io/badge/All_open_pull_requests-79259B?style=for-the-badge" alt="All open pull requests across these projects"></a>
 
 #### Gemba Group
 
