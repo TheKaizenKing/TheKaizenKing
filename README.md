@@ -11,7 +11,7 @@
 
 <div align="center">
   <a href="https://www.gembagroup.co.uk/"><img src="https://img.shields.io/badge/gembagroup.co.uk-79259B?style=for-the-badge" alt="gembagroup.co.uk"></a>
-  <a href="https://www.gembagroup.co.uk/blog/"><img src="https://img.shields.io/badge/Blog-642080?style=for-the-badge" alt="The Gemba Group blog"></a>
+  <a href="https://atthegemba.co.uk/"><img src="https://img.shields.io/badge/At_The_Gemba-642080?style=for-the-badge" alt="At The Gemba"></a>
   <a href="https://www.linkedin.com/in/paul-armstrong/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <img src="https://komarev.com/ghpvc/?username=TheKaizenKing&label=Profile+views&color=79259B&style=for-the-badge" alt="Profile views">
 </div>
@@ -86,13 +86,6 @@ Pull requests: [onlinesafe](https://github.com/TheKaizenKing/onlinesafe/pulls) Â
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TheKaizenKing&theme=github_dark">
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TheKaizenKing&theme=github" alt="My contributions over the last year as a chart">
-  </picture>
-</div>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheKaizenKing/TheKaizenKing/output/contributions-3d-dark.svg">
-    <img src="https://raw.githubusercontent.com/TheKaizenKing/TheKaizenKing/output/contributions-3d.svg" alt="My contribution graph drawn in 3D">
   </picture>
 </div>
 
