@@ -66,14 +66,6 @@ Pull requests: [iron-wing](https://github.com/Invictus-Gaming-Studios/iron-wing/
 Live: [onlinesafe.org.uk](https://onlinesafe.org.uk/)  
 Pull requests: [onlinesafe](https://github.com/TheKaizenKing/onlinesafe/pulls) · [the-dragon-at-the-centre-of-the-maze](https://github.com/TheKaizenKing/the-dragon-at-the-centre-of-the-maze/pulls) · [ai-foundation](https://github.com/TheKaizenKing/ai-foundation/pulls)
 
-### Latest from At The Gemba
-
-<!-- BLOG-POST-LIST:START -->
-- [The Hero’s Journey: a retrospective that looks forward](https://atthegemba.co.uk/p/heros-journey-futurespective)
-- [Design Thinking isn&#39;t just for designers: what I&#39;ve learned helping teams identify the right problems](https://atthegemba.co.uk/p/design-thinking-isnt-just-for-designers)
-- [Get started with OKRs: what I&#39;ve learned helping teams connect work to strategy](https://atthegemba.co.uk/p/get-started-with-okrs)
-<!-- BLOG-POST-LIST:END -->
-
 ### What I build with
 
 <picture>
