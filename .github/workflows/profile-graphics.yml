@@ -1,6 +1,6 @@
 name: Profile graphics
 
-# Redraws the 3D contribution graph and the animated snake once a day.
+# Redraws the animated snake once a day.
 # The drawings go to the "output" branch, so main only changes through pull requests.
 
 on:
@@ -11,7 +11,6 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/profile-graphics.yml"
-      - "conf/**"
 
 permissions:
   contents: write
@@ -23,20 +22,8 @@ concurrency:
 jobs:
   draw:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 10
     steps:
-      - name: Check out the settings
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-
-      - name: Draw the 3D contribution graph
-        uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39 # v0.9.3
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-          USERNAME: ${{ github.repository_owner }}
-          SETTING_JSON: conf/3d-contrib.json
-
       - name: Draw the snake
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
         with:
@@ -49,9 +36,6 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
-          mkdir -p dist
-          cp profile-3d-contrib/*.svg dist/
-          ls -la dist
           cd dist
           git init --quiet --initial-branch=output
           git config user.name "github-actions[bot]"
