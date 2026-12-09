@@ -69,6 +69,9 @@ Pull requests: [onlinesafe](https://github.com/TheKaizenKing/onlinesafe/pulls) Â
 ### Latest from At The Gemba
 
 <!-- BLOG-POST-LIST:START -->
+- [The Heroâ€™s Journey: a retrospective that looks forward](https://atthegemba.co.uk/p/heros-journey-futurespective)
+- [Design Thinking isn&#39;t just for designers: what I&#39;ve learned helping teams identify the right problems](https://atthegemba.co.uk/p/design-thinking-isnt-just-for-designers)
+- [Get started with OKRs: what I&#39;ve learned helping teams connect work to strategy](https://atthegemba.co.uk/p/get-started-with-okrs)
 <!-- BLOG-POST-LIST:END -->
 
 ### What I build with
