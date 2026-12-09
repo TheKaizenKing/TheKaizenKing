@@ -1,16 +1,21 @@
 name: Profile graphics
 
-# Redraws the animated snake once a day.
-# The drawings go to the "output" branch, so main only changes through pull requests.
+# Redraws the repository cards, with their open pull request counts, and the animated snake.
+# The drawings go to the "output" branch, so this job never changes main.
+#
+# The counts need read-only tokens saved as repository secrets (see scripts/render-cards.mjs).
+# Without them the cards are still drawn, just without a count.
 
 on:
   schedule:
-    - cron: "17 5 * * *"
+    - cron: "7 * * * *"
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [main, "claude/**"]
     paths:
       - ".github/workflows/profile-graphics.yml"
+      - "conf/**"
+      - "scripts/**"
 
 permissions:
   contents: write
@@ -24,6 +29,19 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - name: Check out the settings and script
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Draw the repository cards
+        env:
+          PR_TOKEN: ${{ secrets.PR_TOKEN }}
+          PR_TOKEN_THEKAIZENKING: ${{ secrets.PR_TOKEN_THEKAIZENKING }}
+          PR_TOKEN_GEMBA_GROUP: ${{ secrets.PR_TOKEN_GEMBA_GROUP }}
+          PR_TOKEN_INVICTUS_GAMING_STUDIOS: ${{ secrets.PR_TOKEN_INVICTUS_GAMING_STUDIOS }}
+        run: node scripts/render-cards.mjs conf/projects.json dist/cards
+
       - name: Draw the snake
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
         with:

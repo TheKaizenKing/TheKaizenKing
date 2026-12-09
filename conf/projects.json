@@ -1,0 +1,31 @@
+[
+  {
+    "title": "Gemba Group",
+    "repos": [
+      { "owner": "Gemba-Group", "name": "website", "desc": "The Gemba Group website, brand guide and component library.", "live": "www.gembagroup.co.uk" },
+      { "owner": "Gemba-Group", "name": "team-hansei", "desc": "Team Hansei: a team self-assessment for better ways of working, with a PDF to keep.", "live": "hansei.gembagroup.co.uk" },
+      { "owner": "Gemba-Group", "name": "practice-toolkit", "desc": "A library of practical tools and techniques people can use.", "live": "toolkit.gembagroup.co.uk" }
+    ]
+  },
+  {
+    "title": "Plainspoke",
+    "repos": [
+      { "owner": "TheKaizenKing", "name": "plainspoke", "desc": "Websites for small businesses.", "live": "plainspoke.co.uk" }
+    ]
+  },
+  {
+    "title": "Invictus",
+    "repos": [
+      { "owner": "Invictus-Gaming-Studios", "name": "iron-wing", "desc": "The studio's first game." },
+      { "owner": "Invictus-Gaming-Studios", "name": "gridwarden", "desc": "An original isometric action game with a transforming rig." }
+    ]
+  },
+  {
+    "title": "My own",
+    "repos": [
+      { "owner": "TheKaizenKing", "name": "onlinesafe", "desc": "Practical, independent guidance to help UK parents and the public stay safe online.", "live": "onlinesafe.org.uk" },
+      { "owner": "TheKaizenKing", "name": "the-dragon-at-the-centre-of-the-maze", "desc": "The Dragon at the Centre of the Maze, a book." },
+      { "owner": "TheKaizenKing", "name": "ai-foundation", "desc": "Contribution rules and governance for my repositories." }
+    ]
+  }
+]

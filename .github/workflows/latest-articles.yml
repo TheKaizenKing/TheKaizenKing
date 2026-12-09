@@ -1,0 +1,38 @@
+name: Latest articles
+
+# Keeps the "Latest from At The Gemba" list on the profile page up to date.
+# When a new article appears in the feed, this job edits README.md on main directly.
+
+on:
+  schedule:
+    - cron: "23 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main, "claude/**"]
+    paths:
+      - ".github/workflows/latest-articles.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: latest-articles
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the page
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Read the feed and update the list
+        uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # 1.9.8
+        with:
+          feed_list: "https://atthegemba.co.uk/feed"
+          max_post_count: 3
+          commit_message: "Update the latest articles"
+          committer_username: "github-actions[bot]"
+          committer_email: "41898282+github-actions[bot]@users.noreply.github.com"
+          dummy_commit_message: "Keep the scheduled job active"
