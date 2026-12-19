@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="124" viewBox="0 0 410 124" role="img" aria-label="team-hansei: Team Hansei: a team self-assessment for better ways of working, with a PDF to keep.">
+<rect x="0.5" y="0.5" width="409" height="123" rx="10" fill="#F8F7FA" stroke="#E5E0EB"/>
+<rect x="0.5" y="16" width="4" height="92" rx="2" fill="#79259B"/>
+<text x="20" y="32" font-family='-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif' font-size="15" font-weight="600" fill="#79259B">team-hansei</text>
+<rect x="340" y="17" width="54" height="20" rx="10" fill="none" stroke="#E5E0EB"/>
+<text x="367" y="31" text-anchor="middle" font-family='-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif' font-size="11" fill="#59636E">Private</text>
+<text x="20" y="50" font-family='-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif' font-size="11" fill="#59636E">Gemba-Group</text>
+<text x="20" y="72" font-family='-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif' font-size="12.5" fill="#1F2328">Team Hansei: a team self-assessment for better ways of</text>
+<text x="20" y="89" font-family='-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif' font-size="12.5" fill="#1F2328">working, with a PDF to keep.</text>
+<circle cx="24" cy="109" r="4" fill="#79259B"/>
+<text x="34" y="113" font-family='-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif' font-size="11" fill="#59636E">hansei.gembagroup.co.uk</text>
+</svg>
